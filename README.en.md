@@ -141,6 +141,10 @@ with a notice (PRG).
 
 ---
 
+## Credits
+
+- **GS Tables** — **Rusty Hill**, [repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-GS_Tables). Functional inspiration only; the Modo CMS implementation was written independently and does not copy the original code.
+
 ## 9. License
 
 MIT — see [LICENSE](LICENSE).

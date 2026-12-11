@@ -7,6 +7,7 @@
  * Author URI: https://ko-fi.com/multicolorplugins
  * Plugin URI: https://github.com/ModoCMS-Plugins/plugin-modo-tables
  * Text Domain: modo-tables
+ * Credits: GS Tables by Rusty Hill (functional inspiration).
  *
  * @package ModoTables
  */

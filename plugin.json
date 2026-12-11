@@ -10,10 +10,27 @@
   "license": "MIT",
   "description": "Semantyczne tabele z nagłówkiem, podpisem, trybem przewijania lub stosu, paskami, obramowaniem i importem/eksportem CSV.",
   "description_en": "Semantic tables with a header row, caption, scroll or stack responsive mode, stripes, borders and CSV import/export.",
-  "languages": ["pl", "en"],
-  "tags": ["content", "tables", "csv", "data", "accessibility"],
+  "languages": [
+    "pl",
+    "en"
+  ],
+  "tags": [
+    "content",
+    "tables",
+    "csv",
+    "data",
+    "accessibility"
+  ],
   "requires": {
     "php": ">=8.0",
     "modo": ">=3.0"
-  }
+  },
+  "credits": [
+    {
+      "name": "GS Tables",
+      "author": "Rusty Hill",
+      "url": "https://github.com/GetSimpleCMS-CE-plugins/plugin-GS_Tables",
+      "note": "Functional inspiration only; independent implementation for Modo CMS."
+    }
+  ]
 }
