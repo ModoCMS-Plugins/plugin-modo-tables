@@ -1,0 +1,209 @@
+/* Modo Tables - frontend styles (no external dependencies) */
+.modo-table-wrap {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0 0 1.5rem;
+}
+
+.modo-table-wrap *,
+.modo-table-wrap *::before,
+.modo-table-wrap *::after {
+    box-sizing: border-box;
+}
+
+.modo-table-wrap--scroll {
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+}
+
+.modo-table-wrap--scroll:focus-visible {
+    outline: 2px solid #2563eb;
+    outline-offset: 2px;
+}
+
+.modo-table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+    color: inherit;
+    font-size: inherit;
+    line-height: 1.5;
+}
+
+.modo-table caption {
+    padding: 0 0 .6rem;
+    color: inherit;
+    font-weight: 650;
+    text-align: left;
+}
+
+.modo-table th,
+.modo-table td {
+    padding: .65rem .8rem;
+    border-bottom: 1px solid rgba(15, 23, 42, .13);
+    text-align: left;
+    vertical-align: top;
+}
+
+.modo-table thead th {
+    font-weight: 700;
+    background: rgba(15, 23, 42, .04);
+    white-space: nowrap;
+}
+
+.modo-table tbody tr:last-child td,
+.modo-table tbody tr:last-child th {
+    border-bottom: 0;
+}
+
+.modo-table--striped tbody tr:nth-child(even) > td {
+    background: rgba(15, 23, 42, .035);
+}
+
+.modo-table--bordered th,
+.modo-table--bordered td {
+    border: 1px solid rgba(15, 23, 42, .16);
+}
+
+.modo-table--bordered thead th {
+    border-bottom-width: 1px;
+}
+
+.modo-table--compact th,
+.modo-table--compact td {
+    padding: .38rem .55rem;
+}
+
+.modo-table--align-center th,
+.modo-table--align-center td {
+    text-align: center;
+}
+
+.modo-table--align-right th,
+.modo-table--align-right td {
+    text-align: right;
+}
+
+.modo-table td {
+    overflow-wrap: anywhere;
+}
+
+.modo-table a {
+    color: #2563eb;
+    text-underline-offset: 2px;
+}
+
+/* Stack mode: rows become cards on narrow screens. Column labels come from
+   the data-label attribute rendered by the plugin. */
+@media (max-width: 700px) {
+    .modo-table-wrap--stack {
+        overflow: visible;
+    }
+
+    .modo-table-wrap--stack .modo-table,
+    .modo-table-wrap--stack .modo-table caption,
+    .modo-table-wrap--stack .modo-table tbody,
+    .modo-table-wrap--stack .modo-table tr,
+    .modo-table-wrap--stack .modo-table td {
+        display: block;
+        width: 100%;
+    }
+
+    .modo-table-wrap--stack .modo-table caption {
+        padding-bottom: .5rem;
+    }
+
+    .modo-table-wrap--stack .modo-table thead {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        margin: -1px;
+        padding: 0;
+        overflow: hidden;
+        clip: rect(0 0 0 0);
+        clip-path: inset(50%);
+        white-space: nowrap;
+        border: 0;
+    }
+
+    .modo-table-wrap--stack .modo-table tbody tr {
+        margin: 0 0 .85rem;
+        padding: .35rem .7rem;
+        border: 1px solid rgba(15, 23, 42, .15);
+        border-radius: 10px;
+        background: rgba(15, 23, 42, .025);
+    }
+
+    .modo-table-wrap--stack .modo-table tbody tr:last-child {
+        margin-bottom: 0;
+    }
+
+    .modo-table-wrap--stack .modo-table td {
+        display: flex;
+        align-items: flex-start;
+        gap: .65rem;
+        padding: .45rem 0;
+        border-bottom: 1px solid rgba(15, 23, 42, .09);
+        text-align: left;
+    }
+
+    .modo-table-wrap--stack .modo-table tbody tr td:last-child {
+        border-bottom: 0;
+    }
+
+    .modo-table-wrap--stack .modo-table td[data-label]::before {
+        content: attr(data-label);
+        flex: 0 0 38%;
+        max-width: 38%;
+        color: rgba(71, 85, 105, .95);
+        font-size: .82em;
+        font-weight: 700;
+        line-height: 1.45;
+        overflow-wrap: anywhere;
+    }
+
+    .modo-table-wrap--stack .modo-table--align-center td,
+    .modo-table-wrap--stack .modo-table--align-right td {
+        text-align: left;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    .modo-table th,
+    .modo-table td {
+        border-bottom-color: rgba(255, 255, 255, .16);
+    }
+
+    .modo-table thead th {
+        background: rgba(255, 255, 255, .06);
+    }
+
+    .modo-table--striped tbody tr:nth-child(even) > td {
+        background: rgba(255, 255, 255, .045);
+    }
+
+    .modo-table--bordered th,
+    .modo-table--bordered td {
+        border-color: rgba(255, 255, 255, .18);
+    }
+
+    .modo-table a {
+        color: #8bb4ff;
+    }
+
+    @media (max-width: 700px) {
+        .modo-table-wrap--stack .modo-table tbody tr {
+            border-color: rgba(255, 255, 255, .18);
+            background: rgba(255, 255, 255, .035);
+        }
+
+        .modo-table-wrap--stack .modo-table td {
+            border-bottom-color: rgba(255, 255, 255, .1);
+        }
+
+        .modo-table-wrap--stack .modo-table td[data-label]::before {
+            color: rgba(203, 213, 225, .95);
+        }
+    }
+}

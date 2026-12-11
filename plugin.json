@@ -1,0 +1,19 @@
+{
+  "id": "modo-tables",
+  "name": "Modo Tables",
+  "version": "1.0.0",
+  "author": "multicolor-rgb",
+  "author_url": "https://ko-fi.com/multicolorplugins",
+  "plugin_url": "https://github.com/ModoCMS-Plugins/plugin-modo-tables",
+  "donate_url": "https://ko-fi.com/multicolorplugins",
+  "entry": "modo-tables.php",
+  "license": "MIT",
+  "description": "Semantyczne tabele z nagłówkiem, podpisem, trybem przewijania lub stosu, paskami, obramowaniem i importem/eksportem CSV.",
+  "description_en": "Semantic tables with a header row, caption, scroll or stack responsive mode, stripes, borders and CSV import/export.",
+  "languages": ["pl", "en"],
+  "tags": ["content", "tables", "csv", "data", "accessibility"],
+  "requires": {
+    "php": ">=8.0",
+    "modo": ">=3.0"
+  }
+}
